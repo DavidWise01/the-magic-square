@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1919
+slug  : the-magic-square
+seal  : 3c859f9c7531243158227cd234a2e4191a6938b0e866e75214d6f0ad6fc239f7
+prev  : 5e281b3480674471952d8b7127470358c5373efc715632b3b5edc49c96b17f9a
+link  : e17285f6c5d6213934f7d3e3b52e759a6ba38d81b861da31134b899556d5347b
+head  : 16651075227050e62a3d2d0290817d158cbd7dbf5e68d21f1c391f592ce6f58a
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
